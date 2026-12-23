@@ -1,7 +1,11 @@
+[![make.fun · u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2)
+[![rank](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/kertsada-cyber-crime/santal-33-kitchen-perfumery-recipe/rank.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2)
+[![reward](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/kertsada-cyber-crime/santal-33-kitchen-perfumery-recipe/reward.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2)
+
 # Santal 33 at Home — Kitchen Perfumery Recipe
 
 An entry for the make.fun bounty **"Kitchen Perfumery: The Inspired-by Santal 33
-Formula"** (`u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2`).
+Formula"** — see the [bounty page](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2).
 
 `main.py` writes one DIY fragrance formula — a dry sandalwood, cardamom and soft
 leather EDP inspired by Santal 33 — to `/output/entry.txt` (901 characters, 911
